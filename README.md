@@ -1,6 +1,6 @@
 # DeskReady — Deterministic FSSAI Compliance Navigator
 
-*Team:** Novus (Solo Entry — Sreeja Das)  
+**Team:** Novus (Solo Entry — Sreeja Das)  
 **Hackathon:** OpenVerse '26
 ## Live Demo
  **Frontend (Live App):** https://deskready-frontend.vercel.app
