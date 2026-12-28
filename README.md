@@ -1,7 +1,11 @@
 # DeskReady — Deterministic FSSAI Compliance Navigator
 
-**Team:** Novus (Solo Entry — Sreeja Das)  
+*Team:** Novus (Solo Entry — Sreeja Das)  
 **Hackathon:** OpenVerse '26
+## Live Demo
+ **Frontend (Live App):** https://deskready-frontend.vercel.app
+ **Backend API (Docs):** https://deskready-z6ak.onrender.com/docs
+
 
 DeskReady is a deterministic, fail-closed FSSAI licensing readiness engine built with a **FastAPI** backend and an **HTML/JavaScript** frontend. It evaluates business inputs (including code-mixed text), determines the applicable license pathway (Basic / State / Central), flags missing proofs or conflicts, and generates an auditable document checklist.
 
